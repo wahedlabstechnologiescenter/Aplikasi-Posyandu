@@ -1,0 +1,6 @@
+{
+  "name": "SiPosyandu",
+  "description": "Aplikasi lengkap pencatatan kinerja Posyandu, termasuk entri data tumbuh kembang anak (berat badan, tinggi badan, umur) serta penggambaran grafik BB/TB dan TB/U.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
